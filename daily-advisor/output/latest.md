@@ -1,6 +1,6 @@
 # Aly & Shin Product Lab -- Daily Briefing
 
-Date: 2026-11-22 (Asia/Manila)
+Date: 2026-11-23 (Asia/Manila)
 Product catalog: Static application data
 Operational data: Supabase
 
@@ -46,8 +46,8 @@ Recommendation: State and test an explicit cold-chain or time-limit plan before 
 None -- every product has at least one open finding.
 
 ## AI note (optional, Claude-generated -- does not change the ranking above)
-Egg-based baked goods can become a food-safety risk if they sit at room temperature too long. Without a stated storage or time limit, you can't safely hand Blondies to anyone outside the kitchen, and a single bad experience could hurt the brand before launch.
+Why it matters: egg is time- and temperature-sensitive, so a Blondies batch left out too long could make someone sick. A food-safety problem isn't something better flavor or lower costs can fix. Deciding how the product is kept cool, and how long it can safely sit out, protects customers and the business before anything else.
 
-All three actions are the same kind of task, so do them as one session. Write the storage and time-limit plan once for Blondies, then adapt it for Brownies and Chocolate Chip Cookies in that order. Test all three together if your kitchen setup allows it.
+Sequencing: all three actions close the same gap. Write one cold-chain or time-limit plan while working on Blondies. Then adapt and test it for Brownies, then Chocolate Chip Cookies, instead of starting from scratch each time.
 
-AI suggestion: Use that same session to taste and log feedback on the unreviewed latest batches. This clears several stale experiments while the products are already out.
+AI suggestion: while testing those plans, also record tasting feedback, since every active experiment is still missing it.
