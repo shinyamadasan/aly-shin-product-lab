@@ -1,6 +1,6 @@
 # Aly & Shin Product Lab -- Daily Briefing
 
-Date: 2026-11-24 (Asia/Manila)
+Date: 2026-11-26 (Asia/Manila)
 Product catalog: Static application data
 Operational data: Supabase
 
@@ -45,9 +45,4 @@ Recommendation: State and test an explicit cold-chain or time-limit plan before 
 ## Products needing no action
 None -- every product has at least one open finding.
 
-## AI note (optional, Claude-generated -- does not change the ranking above)
-Blondies tops the list because egg-containing baked goods can grow harmful bacteria if held too long at room temperature, and right now there is no written rule for how long V4 can sit out or how it should be stored. A food-safety gap like this matters more than cost or flavor, because one bad batch can make someone sick.
-
-Since all three actions are the same kind of fix, write one shared holding and storage plan first. Then test it on Blondies, and reuse it for Brownies and Chocolate Chip Cookies.
-
-AI suggestion: When you record that plan, also log tasting notes on each product's latest batch, since none of them has feedback yet.
+_Deterministic fallback: this briefing was generated entirely from the Rule Engine, with no AI enrichment this run._
