@@ -1,6 +1,6 @@
 # Aly & Shin Product Lab -- Daily Briefing
 
-Date: 2026-11-30 (Asia/Manila)
+Date: 2026-12-02 (Asia/Manila)
 Product catalog: Static application data
 Operational data: Supabase
 
